@@ -1,0 +1,7 @@
+{
+  "appId": "com.example.goscity",
+  "appName": "gos city",
+  "webDir": "www",
+  "backgroundColor": "#0d0a1a",
+  "android": { "allowMixedContent": false }
+}
